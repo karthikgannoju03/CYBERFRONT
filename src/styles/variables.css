@@ -1,0 +1,13 @@
+:root {
+  --black: #0a1628;
+  --navy: #0d2545;
+  --deep: #1a3a5c;
+  --gold: #c9a84c;
+  --gold-light: #e8c96b;
+  --gold-dim: rgba(201, 168, 76, 0.15);
+  --white: #ffffff;
+  --intel: #7ba8d4;
+  --warm: #f5f0e8;
+  --red: #ff4444;
+  --green: #00c896;
+}
